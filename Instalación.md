@@ -1,3 +1,6 @@
-Clonar Repositori
-configurar BD
-Correr proyecto
+# Instalación
+
+## Clonar repositorio
+
+```bash
+git clone https://github.com/TU-USUARIO/agrometrica-system.git
