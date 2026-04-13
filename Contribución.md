@@ -6,7 +6,7 @@ Esta sección describe el proceso para colaborar en el desarrollo del proyecto A
 
 Para comenzar, se debe clonar el repositorio en el entorno local:
 
-git clone https://github.com/TU-USUARIO/agrometrica-system.git
+git clone https://github.com/jealgaam-ux/agrometrica-system.git
 
 Acceder al directorio del proyecto:
 
