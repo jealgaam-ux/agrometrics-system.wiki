@@ -1,54 +1,56 @@
-# Contribución
+# Requerimientos
 
-Esta sección describe el proceso para colaborar en el desarrollo del proyecto Agrométrica System.
+En esta sección se describen los requerimientos técnicos necesarios para el funcionamiento del sistema Agrométrica System.
 
-## Clonar repositorio
+## Software requerido
 
-Para comenzar, se debe clonar el repositorio en el entorno local:
+- Java 17 o superior
+- Maven
+- PostgreSQL
+- Navegador web moderno
+- Entorno de desarrollo como IntelliJ IDEA o NetBeans
 
-git clone https://github.com/jealgaam-ux/agrometrics-system.git
+## Servidor de aplicación
 
-Acceder al directorio del proyecto:
+El sistema utiliza Spring Boot como servidor de aplicación, ejecutándose con un servidor embebido.
 
-cd agrometrica-system
+## Servidor web
 
-## Crear una rama
+El servidor web se encuentra integrado en Spring Boot, por lo que no es necesario configurar un servidor externo adicional para la ejecución local.
 
-Se debe trabajar sobre una nueva rama para cada cambio o funcionalidad:
+## Base de datos
 
-git checkout -b feature/nueva-funcionalidad
+El sistema utiliza PostgreSQL como gestor de base de datos para almacenar usuarios, registros porcinos y resultados de cálculo.
 
-## Realizar cambios
+La base de datos puede ejecutarse en:
 
-Modificar el código fuente según la funcionalidad o corrección requerida.
+- Entorno local con PostgreSQL instalado
+- Entorno remoto utilizando Railway
 
-## Confirmar cambios
+## Paquetes y dependencias principales
 
-Registrar los cambios realizados mediante un commit:
+- Spring Boot
+- Spring Web
+- Spring Data JPA
+- Spring Security
+- Thymeleaf
+- PostgreSQL Driver
 
-git commit -m "Descripción del cambio"
+## Versión de Java
 
-## Enviar cambios al repositorio remoto
+El proyecto se encuentra configurado para trabajar con Java 17.
 
-Subir la rama creada al repositorio:
+## Requerimientos funcionales principales
 
-git push origin feature/nueva-funcionalidad
-
-## Crear Pull Request
-
-Desde la plataforma GitHub:
-
-- Seleccionar la rama creada
-- Crear un Pull Request hacia la rama principal
-- Describir los cambios realizados
-
-## Revisión y merge
-
-Los cambios deberán ser revisados antes de integrarse al proyecto principal.  
-Una vez aprobados, se realizará el merge correspondiente.
+- Inicio de sesión de usuarios
+- Registro de ciclos porcinos
+- Cálculo automático de indicadores productivos y económicos
+- Almacenamiento de registros en base de datos
+- Consulta de registros mediante filtros
+- Visualización de detalle completo por registro
 
 ## Consideraciones
 
-- Mantener una estructura clara en los commits
-- Documentar adecuadamente los cambios realizados
-- Evitar modificar directamente la rama principal
+- La conexión a base de datos debe estar correctamente configurada
+- El sistema requiere acceso a internet si se utiliza Railway como proveedor de base de datos
+- Las credenciales de usuario deben existir previamente en la base de datos para iniciar sesión
